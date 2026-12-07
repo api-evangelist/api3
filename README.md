@@ -89,7 +89,17 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Api3 Agentic Access](https://apis.io/agentic-access/api3/api3-agentic-access/)
+- [API3 Agentic Access](https://apis.io/agentic-access/api3/api3-agentic-access/)
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [AirnodeListResponse](https://apis.io/schemas/api3/api3-airnode-list-response/)
+- [BatchInsertRequest](https://apis.io/schemas/api3/api3-batch-insert-request/)
+- [BatchInsertResponse](https://apis.io/schemas/api3/api3-batch-insert-response/)
+- [SignedDataResponse](https://apis.io/schemas/api3/api3-signed-data-response/)
+- [StatusResponse](https://apis.io/schemas/api3/api3-status-response/)
 
 #### JSON-LD (1)
 
@@ -105,30 +115,36 @@ Postman and Open Collection request collections.
 - [API3 Signed Airnodes Signed Data API](https://apis.io/collections/api3/open-api3-signed-data-api/)
 - [API3 Signed Airnodes Status API](https://apis.io/collections/api3/open-api3-status-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [API3 API Rules](https://apis.io/rules/api3/api3-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Api3 Authentication](https://apis.io/security/api3/api3-authentication/)
-- [Api3 Domain Security](https://apis.io/security/api3/api3-domain-security/)
+- [API3 Authentication](https://apis.io/security/api3/api3-authentication/)
+- [API3 Domain Security](https://apis.io/security/api3/api3-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Api3 Plans](https://apis.io/plans/api3/api3-plans/)
+- [API3 Plans](https://apis.io/plans/api3/api3-plans/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Api3 Rate Limits](https://apis.io/rate-limits/api3/api3-rate-limits/)
+- [API3 Rate Limits](https://apis.io/rate-limits/api3/api3-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Api3 Finops](https://apis.io/finops/api3/api3-finops/)
+- [API3 Finops](https://apis.io/finops/api3/api3-finops/)
 
 ## Where to find this API
 
@@ -136,12 +152,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://api3.org/)
 - [Documentation](https://docs.api3.org/)
+- [Getting started](https://docs.api3.org/dapps/quickstart/index.html)
 - [Blog](https://blog.api3.org/)
+- [Terms of service](https://api3.org/terms-and-conditions)
+- [Privacy policy](https://api3.org/privacy-policy)
 - [GitHub](https://github.com/api3dao)
 
 ## API Evangelist rating
 
-**Kin Score 31.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 31.5** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -152,7 +171,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 40.5 |
 | Access clarity | 7.9 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 23.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -175,6 +194,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
 
